@@ -1,0 +1,82 @@
+:root {
+    /* família e weights */
+    --ff-primary: "Roboto", Arial, sans-serif;
+    --fw-regular: 400;
+    --fw-medium: 500;
+    --fw-semibold: 600;
+    --fw-bold: 700;
+
+    /* escala de tamanhos (rem) */
+    --fs-xs: 0.875rem; /* 14px */
+    --fs-s: 1rem; /* 16px */
+    --fs-m: 1.125rem; /* 18px */
+    --fs-l: 1.5rem;  /* 24px */
+    --fs-xl: 2rem;  /* 32px */
+    --fs-xxl: 4.5rem; /* 72px */
+
+    /* line-heights */
+    --lh-xs: 1.35;
+    --lh-s: 1.8;
+    --lh-m: 1.45;
+    --lh-l: 1.35;
+    --lh-xl: 1.25;
+    --lh-xxl: 1.15;;
+}
+
+body {
+    font-family: var(--ff-primary);
+}
+
+/* 14px */
+.text-xs {
+    font-size: var(--fs-xs);
+    line-height: var(--lh-xs);
+    font-weight: var(--fw-regular);
+  
+}
+
+/* 16px */
+.text-s {
+    font-size: var(--fs-s);
+    line-height: var(--lh-s);
+    font-weight: var(--fw-regular);
+
+}
+
+/* 18px */
+.text-m {
+    font-size: var(--fs-m);
+    line-height: var(--lh-m);
+    font-weight: var(--fw-regular);
+
+}
+
+/* 24px */
+.text-l {
+    font-size: var(--fs-l);
+    line-height: var(--lh-l);
+    font-weight: var(--fw-regular);
+   
+}
+
+/* 32px */
+.text-xl {
+    font-size: var(--fs-xl);
+    line-height: var(--lh-xl);
+    font-weight: var(--fw-bold);
+
+}
+
+/* 72px */
+.text-xxl {
+    font-size: var(--fs-xxl);
+    line-height: var(--lh-xxl);
+    font-weight: var(--fw-semibold);
+}
+
+
+/* utilitários de peso*/
+.fw-400 { font-weight: var(--fw-regular); }
+.fw-500 { font-weight: var(--fw-medium); }
+.fw-600 { font-weight: var(--fw-semibold); }
+.fw-700 { font-weight: var(--fw-bold); }

@@ -1,0 +1,121 @@
+.introducao-container {
+    max-width: 1200px;
+    padding: 40px 20px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 170px;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 100px;
+    position: relative;
+}
+
+.introducao-container::before {
+    content: "";
+    display: block;
+    width: 123px;
+    height: 43px;
+    background: url("/img/detalhepontilhado.svg") no-repeat center;
+    background-size: contain;
+    position: absolute;
+    top: -20px;
+    right: 0px;
+}
+
+
+.introducao-container::after {
+    content: "";
+    display: inline;
+    width: 123px;
+    height: 43px;
+    background: url("/img/detalhepontilhado.svg") no-repeat center;
+    background-size: contain;
+    position: absolute;
+    bottom: -100px;
+    left: 0px;
+}
+
+.introducao-container h1 {
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.introducao-container h1::before {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 15px;
+    background: url("/img/detalhecircular.svg") no-repeat center;
+    background-size: contain;
+    position: absolute;
+    top: -16px;
+    left: 0px;
+    z-index: 1;
+}
+
+.introducao-container .img-container {
+    position: relative;
+    display: inline-block;
+}
+
+.introducao-container .img-container::before {
+    content: "";
+    display: block;
+    width: 110%;
+    height: 110%;
+    background: url("/img/EllipsePerfil.svg") no-repeat center;
+    background-size: contain;
+    position: absolute;
+    top: 10%; 
+    left: 8%;
+    z-index: 1;
+}
+.introducao-container .img-container img {
+    position: relative;
+    z-index: 2;
+}
+
+.introducao-container img::before {
+    content: "";
+    display: block;
+    width: 410px;
+    height: 410px;
+    background: url("/img/EllipsePerfil.svg") no-repeat center;
+    position: absolute;
+    top: 10px;
+    right: 5px;
+    z-index: 10;
+}
+
+
+@media (max-width: 1000px) {
+    .introducao-container h1 {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 800px) {
+    .introducao-container {
+        grid-row-start: 1fr 1fr;
+        gap: 40px;
+    }
+    .introducao-container h1 {
+        font-size: 2rem;
+    }
+    .introducao-container h1::before {
+        width: 30px;
+        height: 10px;
+        left: 0px;
+    }
+}
+
+@media (max-width: 400px) {
+    .introducao-container {
+        grid-template-columns: 1fr;
+    }
+    .introducao-container img {
+        display: none; 
+    }
+}
+

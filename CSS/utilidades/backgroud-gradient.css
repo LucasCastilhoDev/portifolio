@@ -1,0 +1,4 @@
+.backgroud-gradient {
+ background: linear-gradient(to bottom, var(--bg-gradient-start) 0%, var(--bg-gradient-end) 71%);
+ padding-bottom: 500px;
+}

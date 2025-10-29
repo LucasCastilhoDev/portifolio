@@ -1,0 +1,104 @@
+.tecnologia {
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: center;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.tecnologia-lista {
+    border: 1px solid var(--white);
+    border-radius: 5px;
+    margin-top: 30px;
+}
+
+.tecnologia-lista::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 15px;
+    background: url("/img/detalhecircular.svg") no-repeat center;
+    background-size: contain;
+    position: absolute;
+    top: 60px;
+    right: 0px;
+
+}
+
+.tecnologia-lista ul {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    margin-bottom: 80px;
+    gap: 54px;
+    justify-content: center;
+}
+
+.tecnologia-lista img {
+    width: 70px;
+}
+
+.tecnologia-lista li {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.tecnologia-lista li p {
+    position: absolute;
+    top: 40px;
+}
+
+.react-icon,
+.figma-icon {
+    left: 15px;
+}
+
+.js-icon,
+.mongo-icon,
+.tail-icon {
+    left: 3px;
+}
+.css-icon {
+    left: 22px; 
+}
+.next-icon {
+    left: 15px;
+}
+
+.html-icon {
+    left: 17px;
+}
+
+.node-icon {
+    left: 12px;
+}
+
+.git-icon {
+    left: 25px;
+}
+
+.tecnologia h2 {
+    text-transform: uppercase;
+    padding-top: 40px;
+    text-align: start;
+}
+
+.tecnologia p {
+    padding-top: 40px;
+    text-align: start;
+}
+
+
+@media (max-width: 480px) {
+    .tecnologia h2 {
+        text-transform: capitalize;
+        text-align: initial;
+        margin-left: 25px;
+    }
+
+    .tecnologia p {
+        text-align: initial;
+        margin-left: 25px;
+    }
+
+}

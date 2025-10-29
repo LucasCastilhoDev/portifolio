@@ -1,0 +1,89 @@
+.sobre-mim-container {
+    max-width: 1200px;
+    padding: 40px 20px;
+    margin: 0 auto;
+    margin-top: 150px;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.sobre-mim-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 100px;
+    align-items: start;
+
+}
+
+.sobre-mim-container::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 15px;
+    background: url("/img/detalhecircular.svg") no-repeat center;
+    background-size: contain;
+    position: absolute;
+    top: 48px;
+    right: 20px;
+    z-index: 1;
+}
+
+.sobre-mim-grid div p {
+    padding-right: 30px;
+}
+
+.sobre-mim-card h1, 
+.informacoes-card p {
+    margin-bottom: 15px;
+}
+.informacoes-card h2 {
+    margin-bottom: 5px;
+}
+
+.informacoes-card {
+    
+    align-self: flex-end;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 30px 30px 40px 30px;
+    margin-top: 0px;
+}
+
+.informacoes-card h2,
+.informacoes-card p,
+.informacoes-card a {
+    justify-self: start;
+}
+
+.button-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+.informacoes-card a {
+    text-decoration: none;
+    background-color: var(--white);
+    padding: 5px 30px;
+    border-radius: 50px;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    border: 4px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.informacoes-card a:hover {
+    border: 4px solid var(--text-secondary);
+}
+
+
+.linkedin {
+    gap: 8px;
+}
+
+.button-container .linkedin {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
